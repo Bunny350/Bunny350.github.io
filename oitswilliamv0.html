@@ -34,7 +34,7 @@
   function openNav() {
       const homeLink = document.querySelector(".topnav").children[0];
       const sideMenu = document.getElementById("sidemenu");
-      if (!menuOpen) {
+      if (!menuOpen && (window.innerWidth <= 480)) {
         window.scrollTo(0, 0);
         if (document.querySelector(".dark-theme-override")) {
           homeLink.style.setProperty('--logo-whitetext', '#000');
